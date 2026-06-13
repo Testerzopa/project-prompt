@@ -265,6 +265,50 @@
   .main-links.active {
     left: 0;
   }
+
+   .header-match-day {
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    /* 2. เปลี่ยนกล่องแต่ละคู่จากแนวนอนเป็นแนวตั้ง */
+    .vs-container {
+        flex-direction: column; 
+        gap: 10px; /* ลดระยะห่างระหว่างองค์ประกอบ */
+        padding: 20px 0;
+        width: 100%;
+    }
+
+    /* 3. จัดบล็อกทีมให้อยู่ตรงกลางหน้าจอมือถือ */
+    .team-block {
+        width: 100%;
+        flex: none; /* ยกเลิก flex: 1 ของจอคอม */
+        justify-content: center !important; 
+        text-align: center !important;
+        gap: 12px;
+    }
+
+    /* 4. สลับฝั่งทีมเหย้า (Home) ให้ชื่อทีมอยู่ล่างโลโก้เหมือนกันทัังสองฝั่ง */
+    .home-team {
+        flex-direction: column-reverse; 
+    }
+
+    /* ทีมเยือน (Away) ให้โลโก้อยู่บน ชื่ออยู่ล่าง */
+    .away-team {
+        flex-direction: column;
+    }
+
+    /* 5. ปรับขนาดตัวอักษรชื่อทีมบนมือถือไม่ให้ใหญ่เกินไป */
+    .team-name {
+        font-size: 16px;
+        word-break: break-word; /* ป้องกันชื่อทีมยาวเกินแล้วทะลุจอ */
+    }
+
+    /* 6. จัดกล่องคะแนนตรงกลาง */
+    .score-block {
+        margin: 10px 0; /* เว้นระยะห่างบน-ล่าง ระหว่างทีมเหย้ากับทีมเยือน */
+    }
 }
 
  @media (max-width: 1030px){
